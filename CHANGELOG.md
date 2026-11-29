@@ -31,3 +31,6 @@ All notable changes to this project are documented here.
 
 ### 2026-08-20
 - Documentation pass for clarity and consistency.
+
+### 2026-11-29
+- Reviewed open items and updated project notes.
