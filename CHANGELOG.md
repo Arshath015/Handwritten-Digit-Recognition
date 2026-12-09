@@ -40,3 +40,6 @@ All notable changes to this project are documented here.
 
 ### 2026-12-08
 - Minor internal housekeeping and dependency review.
+
+### 2026-12-09
+- Minor internal housekeeping and dependency review.
